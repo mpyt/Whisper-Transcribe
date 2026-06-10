@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+# Datasets and generated transcripts
+data/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.txt
+!requirements.txt
